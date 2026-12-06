@@ -5,7 +5,7 @@
 		<title>baki-didle-wop-icious</title>
 		<link>https://bakiwop.com/</link>
 		<description>Caveat Lector</description>
-		<lastBuildDate>Sat, 05 Dec 2026 12:42:42 PDT</lastBuildDate>
+		<lastBuildDate>Sun, 06 Dec 2026 13:10:42 PDT</lastBuildDate>
 		<language>en-us</language>
 
 
@@ -14,8 +14,32 @@
 
 
 		<item>
+			<title>2026.12.06</title>
+			<link>https://bakiwop.com/2026.12.html#4</link>
+			<description>snowglobe</description>
+			<content:encoded>
+<![CDATA[
+<p class="abbeynormal">Seasons Greetings</p>
+<p class="embiggen">
+	<video controls loop>
+		<source src="media/seasons.greetings.snowglobe.mp4" type="video/mp4">
+	</video>
+</p>
+]]>
+			</content:encoded>
+			<pubDate>Sun, 06 Dec 2026 13:10:42 PDT</pubDate>
+			<guid>https://bakiwop.com/2026.12.html#4</guid>
+		</item>
+
+
+
+
+
+
+
+		<item>
 			<title>2026.12.05</title>
-			<link>https://bakiwop.com/2026.12.html#5</link>
+			<link>https://bakiwop.com/2026.12.html#3</link>
 			<description>naughty list</description>
 			<content:encoded>
 <![CDATA[
@@ -24,7 +48,7 @@
 ]]>
 			</content:encoded>
 			<pubDate>Sat, 05 Dec 2026 12:42:42 PDT</pubDate>
-			<guid>https://bakiwop.com/2026.12.html#5</guid>
+			<guid>https://bakiwop.com/2026.12.html#3a</guid>
 		</item>
 
 
