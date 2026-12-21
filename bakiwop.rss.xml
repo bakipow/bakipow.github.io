@@ -5,8 +5,34 @@
 		<title>baki-didle-wop-icious</title>
 		<link>https://bakiwop.com/</link>
 		<description>Caveat Lector</description>
-		<lastBuildDate>Tue, 15 Dec 2026 11:19:42 PDT</lastBuildDate>
+		<lastBuildDate>Mon, 21 Dec 2026 11:58:42 PDT</lastBuildDate>
 		<language>en-us</language>
+
+
+
+
+
+
+		<item>
+			<title>2026.12.21</title>
+			<link>https://bakiwop.com/2026.12.html#10</link>
+			<description>winter coastal storm</description>
+			<content:encoded>
+<![CDATA[
+<p class="abbeynormal">Seasons Greetings</p>
+<p>Winter coastal storms at night where the darkness swallows the light, where the wind roars so loudly through the conifers that it drowns out the pounding of the Pacific Ocean, where the rain and hail bash against the house from all sides and the power fails and you're left with only a single battery-powered lantern against the unthinking ferocity of the storm . . . it's nights like this that make up for the lack of snow in our lives.</p>
+<p class="embiggen">
+	<video controls loop>
+		<source src="media/seasons.greetings.storm.mp4" type="video/mp4">
+	</video>
+</p>
+<p class="embiggen"><img src="media/seasons.greetings.rainbow.png" alt="Rainbow on the coast." title="Rainbow after the storm, taken on the way to work."/></p>
+]]>
+			</content:encoded>
+			<pubDate>Mon, 21 Dec 2026 11:58:42 PDT</pubDate>
+			<guid>https://bakiwop.com/2026.12.html#10</guid>
+		</item>
+
 
 
 
