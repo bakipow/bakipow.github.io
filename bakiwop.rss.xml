@@ -5,8 +5,47 @@
 		<title>baki-didle-wop-icious</title>
 		<link>https://bakiwop.com/</link>
 		<description>Caveat Lector</description>
-		<lastBuildDate>Mon, 21 Dec 2026 11:58:42 PDT</lastBuildDate>
+		<lastBuildDate>Thu, 24 Dec 2026 12:58:42 PDT</lastBuildDate>
 		<language>en-us</language>
+
+
+
+
+
+
+		<item>
+			<title>2026.12.24</title>
+			<link>https://bakiwop.com/2026.12.html#11</link>
+			<description>christmas eve storm</description>
+			<content:encoded>
+<![CDATA[
+<p class="abbeynormal">Seasons Greetings</p>
+<p class="abbeynormal">Christmas Eve Storm</p>
+<p class="embiggen">
+	<video controls loop>
+		<source src="media/seasons.greetings.christmas.eve.mp4" type="video/mp4">
+	</video>
+</p>
+<br/><br/>
+<p class="abbeynormal">Seagulls love catching the wind.</p>
+<p class="embiggen">
+	<video controls loop>
+		<source src="media/seasons.greetings.there.mp4" type="video/mp4">
+	</video>
+</p>
+<br/><br/>
+<p class="abbeynormal">Takes them a little longer to go back the other way.</p>
+<p class="embiggen">
+	<video controls loop>
+		<source src="media/seasons.greetings.back.mp4" type="video/mp4">
+	</video>
+</p>
+]]>
+			</content:encoded>
+			<pubDate>Thu, 24 Dec 2026 12:58:42 PDT</pubDate>
+			<guid>https://bakiwop.com/2026.12.html#11</guid>
+		</item>
+
 
 
 
