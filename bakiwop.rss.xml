@@ -5,8 +5,33 @@
 		<title>baki-didle-wop-icious</title>
 		<link>https://bakiwop.com/</link>
 		<description>Caveat Lector</description>
-		<lastBuildDate>Thu, 24 Dec 2026 12:58:42 PDT</lastBuildDate>
+		<lastBuildDate>Mon, 28 Dec 2026 10:17:42 PDT</lastBuildDate>
 		<language>en-us</language>
+
+
+
+
+
+
+		<item>
+			<title>2026.12.28</title>
+			<link>https://bakiwop.com/2026.12.html#12</link>
+			<description>possum and dear</description>
+			<content:encoded>
+<![CDATA[
+<p class="abbeynormal">Seasons Greetings</p>
+<p class="abbeynormal">Marsupial friend and teenage deer chillin' in the back yard.</p>
+<p class="embiggen">
+	<video controls loop>
+		<source src="media/seasons.greetings.oppossum.deer.mp4" type="video/mp4">
+	</video>
+</p>
+]]>
+			</content:encoded>
+			<pubDate>Mon, 28 Dec 2026 10:17:42 PDT</pubDate>
+			<guid>https://bakiwop.com/2026.12.html#12</guid>
+		</item>
+
 
 
 
